@@ -14,7 +14,7 @@
     name: 'PKBM Montessori Global Indonesia Unggul',
     email: 'montessoriglobal.unggul@gmail.com',
     address: 'Komplek Depok Maharaja Blok D7, Jl. Sawangan, Depok, Jawa Barat, Indonesia.',
-    whatsapp: '6281234567890', // Placeholder: replace with the official number
+    whatsapp: '62895384112459', // Placeholder: replace with the official number
     hours: ['Senin – Jumat: 08.00 – 16.00 WIB', 'Sabtu: 08.00 – 13.00 WIB']
   });
 
