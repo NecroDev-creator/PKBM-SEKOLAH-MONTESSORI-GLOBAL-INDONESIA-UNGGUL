@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      PKBM SEKOLAH MONTESSORI GLOBAL INDONESIA UNGGUL | Learning and Skills in
+      Depok
+    </title>
+    <meta
+      name="description"
+      content="A learning institution in Depok connecting equivalency education, vocational skills, language development, inclusive learning and career preparation."
+    />
+    <meta name="theme-color" content="#0A192F" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="PKBM Montessori Global Indonesia Unggul"
+    />
+    <meta
+      property="og:description"
+      content="Education Without Boundaries. Skills Without Limits."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=75"
+    />
+    <meta property="og:locale" content="en_US" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/images/hero-pkbm.jpg"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <noscript
+      ><style>
+        [data-aos] {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style></noscript
+    >
+    <style type="text/tailwindcss">
+      @layer base {
+        h1,
+        h2,
+        h3 {
+          @apply font-serif;
+        }
+        :focus-visible {
+          outline: 3px solid #d4af37;
+          outline-offset: 3px;
+        }
+        section {
+          scroll-margin-top: 5rem;
+        }
+      }
+      @layer components {
+        .wrap {
+          @apply max-w-7xl mx-auto px-5;
+        }
+        .h2 {
+          @apply text-3xl md:text-4xl font-semibold leading-tight;
+        }
+        .btn {
+          @apply inline-flex items-center justify-center text-center min-h-[52px] px-7 py-3 rounded-lg text-sm font-semibold border border-gold transition-all duration-300 ease-in-out;
+        }
+        .btn-gold {
+          @apply btn bg-gold text-navy hover:bg-white;
+        }
+        .card {
+          @apply bg-white border border-navy/10 flex flex-col;
+        }
+        .card-img {
+          @apply w-full h-52 object-cover bg-navy;
+        }
+        .more {
+          @apply mt-auto pt-4 font-semibold underline decoration-gold decoration-2 underline-offset-4;
+        }
+        .frame {
+          @apply relative p-3 before:absolute before:left-0 before:top-0 before:w-16 before:h-16 before:border-l-2 before:border-t-2 before:border-gold after:absolute after:right-0 after:bottom-0 after:w-16 after:h-16 after:border-r-2 after:border-b-2 after:border-gold;
+        }
+      }
+    </style>
+    <style>
+      .hero-img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .hero-shade {
+        display: none;
+      }
+      /* Photo becomes a background only on wide landscape screens; elsewhere it is shown whole, above the text */
+      @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+        .hero-section {
+          min-height: 100vh;
+          padding-top: 0;
+        }
+        .hero-stage {
+          padding-top: 5rem;
+        }
+        .hero-img {
+          position: absolute;
+          inset: 0;
+          z-index: -2;
+          height: 100%;
+          object-fit: cover;
+          object-position: 0 65%;
+        }
+        .hero-shade {
+          display: block;
+          position: absolute;
+          inset: 0;
+          z-index: -1;
+          background:
+            linear-gradient(
+              to left,
+              rgba(10, 25, 47, 0.76) 28%,
+              rgba(10, 25, 47, 0.48) 50%,
+              rgba(10, 25, 47, 0) 68%
+            ),
+            linear-gradient(
+              to bottom,
+              rgba(10, 25, 47, 0.8),
+              rgba(10, 25, 47, 0) 9rem
+            );
+        }
+        .hero-copy {
+          margin-left: auto;
+          width: 56%;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-end;
+          text-align: right;
+          text-shadow: 0 1px 12px rgba(10, 25, 47, 0.85);
+        }
+        .hero-copy h1 {
+          font-size: min(3.4vw, 3rem);
+        }
+        .hero-stage > .wrap {
+          padding-top: 1.5rem;
+          padding-bottom: 1.5rem;
+        }
+        .hero-copy a {
+          text-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-ivory text-navy font-sans leading-relaxed antialiased">
+    <div id="site-header"></div>
+
+    <main id="main">
+      <section
+        aria-labelledby="hero-title"
+        class="hero-section relative flex flex-col pt-20 bg-navy text-white"
+      >
+        <div class="hero-stage relative isolate flex flex-col grow">
+          <img
+            src="assets/images/hero-pkbm.jpg"
+            onerror="
+              this.onerror = null;
+              this.src =
+                'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80';
+            "
+            alt="PKBM Sekolah Montessori Global Indonesia Unggul Building"
+            width="1132"
+            height="864"
+            loading="eager"
+            fetchpriority="high"
+            class="hero-img"
+          />
+          <div aria-hidden="true" class="hero-shade"></div>
+          <div
+            class="wrap w-full grow flex flex-col justify-center py-10 sm:py-14"
+            data-aos="fade-up"
+          >
+            <div class="hero-copy">
+              <p class="mb-5 text-sm font-semibold text-gold">
+                PKBM Montessori Global Indonesia Unggul
+              </p>
+              <h1
+                id="hero-title"
+                class="max-w-4xl text-3xl sm:text-5xl lg:text-5xl xl:text-6xl font-semibold leading-tight [text-wrap:balance]"
+              >
+                Education Without Boundaries.<br />Skills Without Limits.
+              </h1>
+              <p class="mt-6 max-w-xl text-lg text-white/90">
+                A learning institution focused on academic development,
+                practical vocational competencies, inclusive learning and
+                pathways to global opportunities.
+              </p>
+              <div class="mt-9 flex flex-col sm:flex-row gap-4">
+                <a href="academic.html" class="btn-gold">Explore Our Programs</a
+                ><a href="about.html" class="btn hover:bg-white hover:text-navy"
+                  >Discover Our Institution</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <nav aria-label="Quick navigation" class="wrap w-full pb-24 sm:pb-10">
+          <ul
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-1 lg:gap-0 lg:divide-x lg:divide-white/15 rounded-xl border border-white/15 bg-white/10 backdrop-blur-md p-2 shadow-xl"
+          >
+            <li>
+              <a
+                href="academic.html"
+                class="flex h-full min-h-[64px] items-center gap-3 rounded-lg px-4 py-3 text-sm font-semibold hover:bg-white/10"
+                ><i
+                  data-lucide="book-open"
+                  class="w-5 h-5 shrink-0 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span>Equivalency Education (Paket A-C)</span></a
+              >
+            </li>
+            <li>
+              <a
+                href="academies.html"
+                class="flex h-full min-h-[64px] items-center gap-3 rounded-lg px-4 py-3 text-sm font-semibold hover:bg-white/10"
+                ><i
+                  data-lucide="wrench"
+                  class="w-5 h-5 shrink-0 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span>5 Vocational Academies</span></a
+              >
+            </li>
+            <li>
+              <a
+                href="inclusive.html"
+                class="flex h-full min-h-[64px] items-center gap-3 rounded-lg px-4 py-3 text-sm font-semibold hover:bg-white/10"
+                ><i
+                  data-lucide="heart-handshake"
+                  class="w-5 h-5 shrink-0 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span>Inclusive Learning</span></a
+              >
+            </li>
+            <li>
+              <a
+                href="career.html"
+                class="flex h-full min-h-[64px] items-center gap-3 rounded-lg px-4 py-3 text-sm font-semibold hover:bg-white/10"
+                ><i
+                  data-lucide="globe"
+                  class="w-5 h-5 shrink-0 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span>Global Career &amp; University</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </section>
+      <section
+        aria-labelledby="intro-title"
+        class="wrap py-16 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center"
+      >
+        <div data-aos="fade-up">
+          <h2 id="intro-title" class="h2">
+            One learning journey, from foundation to future
+          </h2>
+          <p class="mt-5 text-muted">
+            PKBM Montessori Global Indonesia Unggul brings academic learning and
+            real-world preparation together, so learners can build knowledge and
+            use it.
+          </p>
+          <div data-tabs class="mt-8">
+            <div
+              data-tablist
+              aria-labelledby="intro-title"
+              class="flex flex-wrap gap-2"
+            >
+              <button
+                type="button"
+                data-tab
+                class="flex items-center gap-2 border border-navy/20 px-4 py-3 text-sm font-semibold aria-selected:bg-navy aria-selected:text-white"
+              >
+                <i
+                  data-lucide="book-open"
+                  class="w-4 h-4 text-gold"
+                  aria-hidden="true"
+                ></i
+                >Equivalency education</button
+              ><button
+                type="button"
+                data-tab
+                class="flex items-center gap-2 border border-navy/20 px-4 py-3 text-sm font-semibold aria-selected:bg-navy aria-selected:text-white"
+              >
+                <i
+                  data-lucide="wrench"
+                  class="w-4 h-4 text-gold"
+                  aria-hidden="true"
+                ></i
+                >Vocational learning</button
+              ><button
+                type="button"
+                data-tab
+                class="flex items-center gap-2 border border-navy/20 px-4 py-3 text-sm font-semibold aria-selected:bg-navy aria-selected:text-white"
+              >
+                <i
+                  data-lucide="languages"
+                  class="w-4 h-4 text-gold"
+                  aria-hidden="true"
+                ></i
+                >Global language development</button
+              ><button
+                type="button"
+                data-tab
+                class="flex items-center gap-2 border border-navy/20 px-4 py-3 text-sm font-semibold aria-selected:bg-navy aria-selected:text-white"
+              >
+                <i
+                  data-lucide="accessibility"
+                  class="w-4 h-4 text-gold"
+                  aria-hidden="true"
+                ></i
+                >Inclusive education</button
+              ><button
+                type="button"
+                data-tab
+                class="flex items-center gap-2 border border-navy/20 px-4 py-3 text-sm font-semibold aria-selected:bg-navy aria-selected:text-white"
+              >
+                <i
+                  data-lucide="briefcase"
+                  class="w-4 h-4 text-gold"
+                  aria-hidden="true"
+                ></i
+                >Career preparation
+              </button>
+            </div>
+            <div data-tab-panel class="mt-4 bg-white border-l-4 border-gold">
+              <div class="flex flex-col sm:flex-row items-center gap-5 p-4">
+                <img
+                  src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&q=80"
+                  alt="Books and notes on a study desk"
+                  width="400"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full sm:w-40 aspect-[4/3] shrink-0"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <p class="text-muted">
+                  Flexible academic study for learners on different routes.
+                </p>
+              </div>
+            </div>
+            <div data-tab-panel class="mt-4 bg-white border-l-4 border-gold">
+              <div class="flex flex-col sm:flex-row items-center gap-5 p-4">
+                <img
+                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80"
+                  alt="Colleagues in discussion at work"
+                  width="400"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full sm:w-40 aspect-[4/3] shrink-0"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <p class="text-muted">
+                  Practice-based skills connected to working life.
+                </p>
+              </div>
+            </div>
+            <div data-tab-panel class="mt-4 bg-white border-l-4 border-gold">
+              <div class="flex flex-col sm:flex-row items-center gap-5 p-4">
+                <img
+                  src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
+                  alt="Students talking together"
+                  width="400"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full sm:w-40 aspect-[4/3] shrink-0"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <p class="text-muted">
+                  Communication for study, work and cultural exchange.
+                </p>
+              </div>
+            </div>
+            <div data-tab-panel class="mt-4 bg-white border-l-4 border-gold">
+              <div class="flex flex-col sm:flex-row items-center gap-5 p-4">
+                <img
+                  src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1200&q=80"
+                  alt="Children learning in a classroom"
+                  width="400"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full sm:w-40 aspect-[4/3] shrink-0"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <p class="text-muted">
+                  Support that responds to individual learning needs.
+                </p>
+              </div>
+            </div>
+            <div data-tab-panel class="mt-4 bg-white border-l-4 border-gold">
+              <div class="flex flex-col sm:flex-row items-center gap-5 p-4">
+                <img
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
+                  alt="Students studying together"
+                  width="400"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full sm:w-40 aspect-[4/3] shrink-0"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <p class="text-muted">
+                  Guidance, work readiness and planning for next steps.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame" data-aos="fade-up">
+          <div class="overflow-hidden shadow-xl">
+            <img
+              src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80"
+              alt="Learners attending a session in a bright classroom"
+              width="900"
+              height="1125"
+              loading="lazy"
+              decoding="async"
+              class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[4/5]"
+              onerror="
+                this.onerror = null;
+                this.src =
+                  'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+              "
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        aria-labelledby="academies-title"
+        class="bg-white py-16 md:py-24"
+      >
+        <div class="wrap">
+          <div class="border-l-4 border-gold pl-6">
+            <h2 id="academies-title" class="h2">Five Global Academies</h2>
+            <p class="mt-4 max-w-2xl text-muted">
+              Choose a field and develop practical competencies alongside
+              professional character.
+            </p>
+          </div>
+          <div
+            class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-7"
+          >
+            <article
+              data-aos="fade-up"
+              class="group flex flex-col bg-ivory border border-navy/10 transition hover:border-gold hover:shadow-xl lg:col-span-3"
+            >
+              <div class="overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80"
+                  alt="Resort hotel with a swimming pool"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[16/9]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+              </div>
+              <div class="p-7 flex flex-col grow">
+                <span
+                  class="mb-4 flex w-12 h-12 items-center justify-center bg-navy"
+                  ><i
+                    data-lucide="hotel"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-2xl">International Hospitality</h3>
+                <p class="mt-2 text-muted">
+                  Learn to welcome and serve guests from diverse cultures.
+                </p>
+                <p class="mt-4 mb-2 pt-4 border-t border-gold/50 text-sm">
+                  <strong>Focus:</strong> guest service, housekeeping and
+                  professional communication.
+                </p>
+                <a href="academies.html" class="more"
+                  >Explore More<span class="sr-only">
+                    about Hospitality</span
+                  ></a
+                >
+              </div>
+            </article>
+            <article
+              data-aos="fade-up"
+              class="group flex flex-col bg-ivory border border-navy/10 transition hover:border-gold hover:shadow-xl lg:col-span-3"
+            >
+              <div class="overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&q=80"
+                  alt="Caregiver supporting an older person"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[16/9]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+              </div>
+              <div class="p-7 flex flex-col grow">
+                <span
+                  class="mb-4 flex w-12 h-12 items-center justify-center bg-navy"
+                  ><i
+                    data-lucide="heart-handshake"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-2xl">
+                  International Caregiver &amp; Elderly Care
+                </h3>
+                <p class="mt-2 text-muted">
+                  Develop respectful, attentive skills for supporting others.
+                </p>
+                <p class="mt-4 mb-2 pt-4 border-t border-gold/50 text-sm">
+                  <strong>Focus:</strong> daily living support, safety, empathy
+                  and communication.
+                </p>
+                <a href="academies.html" class="more"
+                  >Explore More<span class="sr-only"> about Caregiving</span></a
+                >
+              </div>
+            </article>
+            <article
+              data-aos="fade-up"
+              class="group flex flex-col bg-ivory border border-navy/10 transition hover:border-gold hover:shadow-xl lg:col-span-2"
+            >
+              <div class="overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80"
+                  alt="People preparing food together in a kitchen"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[4/3]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+              </div>
+              <div class="p-7 flex flex-col grow">
+                <span
+                  class="mb-4 flex w-12 h-12 items-center justify-center bg-navy"
+                  ><i
+                    data-lucide="chef-hat"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-2xl">
+                  International Culinary &amp; Food Services
+                </h3>
+                <p class="mt-2 text-muted">
+                  Build confidence in the kitchen and dining service.
+                </p>
+                <p class="mt-4 mb-2 pt-4 border-t border-gold/50 text-sm">
+                  <strong>Focus:</strong> food preparation, hygiene and service.
+                </p>
+                <a href="academies.html" class="more"
+                  >Explore More<span class="sr-only"> about Culinary</span></a
+                >
+              </div>
+            </article>
+            <article
+              data-aos="fade-up"
+              class="group flex flex-col bg-ivory border border-navy/10 transition hover:border-gold hover:shadow-xl lg:col-span-2"
+            >
+              <div class="overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+                  alt="Laptop displaying programming code"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[4/3]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+              </div>
+              <div class="p-7 flex flex-col grow">
+                <span
+                  class="mb-4 flex w-12 h-12 items-center justify-center bg-navy"
+                  ><i
+                    data-lucide="monitor"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-2xl">
+                  Digital Technology &amp; Creative Media
+                </h3>
+                <p class="mt-2 text-muted">
+                  Turn ideas into useful digital work.
+                </p>
+                <p class="mt-4 mb-2 pt-4 border-t border-gold/50 text-sm">
+                  <strong>Focus:</strong> digital literacy, design and content
+                  production.
+                </p>
+                <a href="academies.html" class="more"
+                  >Explore More<span class="sr-only">
+                    about Digital Technology</span
+                  ></a
+                >
+              </div>
+            </article>
+            <article
+              data-aos="fade-up"
+              class="group flex flex-col bg-ivory border border-navy/10 transition hover:border-gold hover:shadow-xl lg:col-span-2"
+            >
+              <div class="overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80"
+                  alt="Relaxing massage treatment at a spa"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[4/3]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+              </div>
+              <div class="p-7 flex flex-col grow">
+                <span
+                  class="mb-4 flex w-12 h-12 items-center justify-center bg-navy"
+                  ><i
+                    data-lucide="flower-2"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-2xl">
+                  Beauty, Spa &amp; Indonesian Herbal Wellness
+                </h3>
+                <p class="mt-2 text-muted">
+                  Explore personal care informed by Indonesian traditions.
+                </p>
+                <p class="mt-4 mb-2 pt-4 border-t border-gold/50 text-sm">
+                  <strong>Focus:</strong> beauty, spa hygiene and herbal
+                  knowledge.
+                </p>
+                <a href="academies.html" class="more"
+                  >Explore More<span class="sr-only">
+                    about Beauty and Wellness</span
+                  ></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="paths-title" class="wrap py-16 md:py-24">
+        <h2 id="paths-title" class="h2 text-center">Three Global Pathways</h2>
+        <div
+          data-accordion
+          data-aos="fade-up"
+          class="mt-10 max-w-4xl mx-auto border-t-2 border-gold"
+        >
+          <article class="border-b border-navy/15">
+            <h3>
+              <button
+                type="button"
+                data-accordion-trigger
+                id="path-btn-0"
+                aria-controls="path-0"
+                aria-expanded="true"
+                class="group flex w-full items-center gap-4 py-6 text-left text-2xl"
+              >
+                <i
+                  data-lucide="briefcase"
+                  class="w-6 h-6 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span class="grow">Global Career</span
+                ><i
+                  data-lucide="chevron-down"
+                  class="w-5 h-5 text-navy transition group-aria-expanded:rotate-180"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </h3>
+            <div
+              id="path-0"
+              data-accordion-panel
+              role="region"
+              aria-labelledby="path-btn-0"
+            >
+              <div class="pb-8 grid md:grid-cols-2 gap-7 items-center">
+                <img
+                  src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80"
+                  alt="Young professionals collaborating at a table"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full aspect-[3/2]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <div>
+                  <p class="mb-3 text-muted">
+                    Prepare your skills, language and professional habits for
+                    work in diverse settings.
+                  </p>
+                  <a href="career.html" class="more inline-block"
+                    >View career preparation</a
+                  >
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="border-b border-navy/15">
+            <h3>
+              <button
+                type="button"
+                data-accordion-trigger
+                id="path-btn-1"
+                aria-controls="path-1"
+                aria-expanded="true"
+                class="group flex w-full items-center gap-4 py-6 text-left text-2xl"
+              >
+                <i
+                  data-lucide="graduation-cap"
+                  class="w-6 h-6 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span class="grow">Higher Education</span
+                ><i
+                  data-lucide="chevron-down"
+                  class="w-5 h-5 text-navy transition group-aria-expanded:rotate-180"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </h3>
+            <div
+              id="path-1"
+              data-accordion-panel
+              role="region"
+              aria-labelledby="path-btn-1"
+            >
+              <div class="pb-8 grid md:grid-cols-2 gap-7 items-center">
+                <img
+                  src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80"
+                  alt="Graduation caps raised in the air"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full aspect-[3/2]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <div>
+                  <p class="mb-3 text-muted">
+                    Explore study options and prepare for university
+                    applications and academic life.
+                  </p>
+                  <a href="university.html" class="more inline-block"
+                    >Visit the University Center</a
+                  >
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="border-b border-navy/15">
+            <h3>
+              <button
+                type="button"
+                data-accordion-trigger
+                id="path-btn-2"
+                aria-controls="path-2"
+                aria-expanded="true"
+                class="group flex w-full items-center gap-4 py-6 text-left text-2xl"
+              >
+                <i
+                  data-lucide="lightbulb"
+                  class="w-6 h-6 text-gold"
+                  aria-hidden="true"
+                ></i
+                ><span class="grow">Entrepreneurship</span
+                ><i
+                  data-lucide="chevron-down"
+                  class="w-5 h-5 text-navy transition group-aria-expanded:rotate-180"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </h3>
+            <div
+              id="path-2"
+              data-accordion-panel
+              role="region"
+              aria-labelledby="path-btn-2"
+            >
+              <div class="pb-8 grid md:grid-cols-2 gap-7 items-center">
+                <img
+                  src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80"
+                  alt="A small team discussing a business idea"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="object-cover bg-navy w-full aspect-[3/2]"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                  "
+                />
+                <div>
+                  <p class="mb-3 text-muted">
+                    Test ideas, plan responsibly and apply vocational skills to
+                    create value.
+                  </p>
+                  <a href="academic.html" class="more inline-block"
+                    >See related programs</a
+                  >
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        aria-labelledby="inclusive-title"
+        class="bg-navy text-white py-16 md:py-24"
+      >
+        <div
+          class="wrap grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center"
+        >
+          <div class="frame" data-aos="fade-up">
+            <div class="overflow-hidden shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80"
+                alt="Teacher guiding children in a classroom"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[4/3]"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                "
+              />
+            </div>
+          </div>
+          <div data-aos="fade-up">
+            <h2 id="inclusive-title" class="h2">
+              Every learner deserves a way in
+            </h2>
+            <p class="mt-5 mb-8 text-white/85">
+              We are committed to accessible, supportive and adaptable learning:
+              listening to each learner, adjusting approaches and working with
+              families.
+            </p>
+            <a href="inclusive.html" class="btn-gold"
+              >Explore Inclusive Education</a
+            >
+          </div>
+        </div>
+      </section>
+      <section
+        aria-labelledby="vision-title"
+        class="wrap py-16 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center"
+      >
+        <div data-aos="fade-up">
+          <h2 id="vision-title" class="h2">Our Vision</h2>
+          <p
+            class="mt-6 border-l-4 border-gold pl-6 font-serif text-2xl md:text-3xl leading-relaxed"
+          >
+            To nurture lifelong learners who combine knowledge, global
+            competencies and humanity to improve their lives and communities.
+          </p>
+        </div>
+        <div class="frame" data-aos="fade-up">
+          <div class="overflow-hidden shadow-xl">
+            <img
+              src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80"
+              alt="Library shelves in a study space"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+              class="object-cover bg-navy w-full transition duration-700 motion-safe:group-hover:scale-105 motion-safe:hover:scale-105 aspect-[4/3]"
+              onerror="
+                this.onerror = null;
+                this.src =
+                  'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+              "
+            />
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="why-title" class="bg-white py-16 md:py-24">
+        <div class="wrap">
+          <h2 id="why-title" class="h2 text-center">Why learn with us</h2>
+          <ul class="mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+            <li data-aos="fade-up" class="bg-ivory border border-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
+                alt="Person writing study notes"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                class="object-cover bg-navy w-full aspect-[4/3]"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                "
+              />
+              <div class="p-5">
+                <span
+                  class="relative -mt-11 mb-4 flex w-12 h-12 items-center justify-center bg-navy border border-gold"
+                  ><i
+                    data-lucide="clock"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-xl">Flexible learning</h3>
+                <p class="mt-2 text-muted">
+                  Approaches that consider different schedules and paces.
+                </p>
+              </div>
+            </li>
+            <li data-aos="fade-up" class="bg-ivory border border-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
+                alt="People working together on laptops"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                class="object-cover bg-navy w-full aspect-[4/3]"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                "
+              />
+              <div class="p-5">
+                <span
+                  class="relative -mt-11 mb-4 flex w-12 h-12 items-center justify-center bg-navy border border-gold"
+                  ><i
+                    data-lucide="wrench"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-xl">Practical skills</h3>
+                <p class="mt-2 text-muted">
+                  Learning by doing, with real situations in mind.
+                </p>
+              </div>
+            </li>
+            <li data-aos="fade-up" class="bg-ivory border border-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1200&q=80"
+                alt="Young child taking part in an activity"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                class="object-cover bg-navy w-full aspect-[4/3]"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                "
+              />
+              <div class="p-5">
+                <span
+                  class="relative -mt-11 mb-4 flex w-12 h-12 items-center justify-center bg-navy border border-gold"
+                  ><i
+                    data-lucide="users"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-xl">Inclusive learning</h3>
+                <p class="mt-2 text-muted">
+                  Respect for varied needs, strengths and backgrounds.
+                </p>
+              </div>
+            </li>
+            <li data-aos="fade-up" class="bg-ivory border border-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80"
+                alt="World map for travel planning"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                class="object-cover bg-navy w-full aspect-[4/3]"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                "
+              />
+              <div class="p-5">
+                <span
+                  class="relative -mt-11 mb-4 flex w-12 h-12 items-center justify-center bg-navy border border-gold"
+                  ><i
+                    data-lucide="globe"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-xl">Global perspectives</h3>
+                <p class="mt-2 text-muted">
+                  Language and cultural awareness for a connected world.
+                </p>
+              </div>
+            </li>
+            <li data-aos="fade-up" class="bg-ivory border border-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
+                alt="Participants in a group workshop"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                class="object-cover bg-navy w-full aspect-[4/3]"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+                "
+              />
+              <div class="p-5">
+                <span
+                  class="relative -mt-11 mb-4 flex w-12 h-12 items-center justify-center bg-navy border border-gold"
+                  ><i
+                    data-lucide="sprout"
+                    class="w-6 h-6 text-gold"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <h3 class="text-xl">Personal development</h3>
+                <p class="mt-2 text-muted">
+                  Confidence, responsibility and good character.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section
+        aria-labelledby="cta-title"
+        class="relative isolate bg-navy text-white text-center px-5 py-28"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80"
+          alt="Young learner concentrating on schoolwork"
+          width="1200"
+          height="800"
+          loading="lazy"
+          decoding="async"
+          class="object-cover bg-navy absolute inset-0 -z-20 w-full h-full"
+          onerror="
+            this.onerror = null;
+            this.src =
+              'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80';
+          "
+        />
+        <div class="absolute inset-0 -z-10 bg-navy/85"></div>
+        <div data-aos="fade-up">
+          <h2 id="cta-title" class="h2">Your Future Begins With Learning.</h2>
+          <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+            <a href="academic.html" class="btn-gold"
+              >Explore Academic Programs</a
+            ><a href="admission.html" class="btn hover:bg-white hover:text-navy"
+              >Contact Our Institution</a
+            >
+          </div>
+          <p
+            class="mt-16 pt-10 border-t border-gold/40 max-w-4xl mx-auto font-serif text-2xl md:text-4xl text-gold"
+          >
+            Faith. Knowledge. Skills. Humanity.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <noscript
+      ><p class="p-5 text-center">
+        Please enable JavaScript for navigation. Contact:
+        montessoriglobal.unggul@gmail.com
+      </p></noscript
+    >
+  </body>
+</html>
