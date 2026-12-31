@@ -2,7 +2,9 @@
    SITE CONFIGURATION: edit these two values
    WhatsApp: digits only, with country code and no "+" (starts with 62 in Indonesia)
    ============================================================ */
-const WHATSAPP_NUMBER = "REPLACE_WITH_OFFICIAL_NUMBER";
+const WHATSAPP_NUMBER = "6281288052340"; // 0812-8805-2340
+// <!-- SLOT NOMOR WA KE-2 --> isi di antara tanda kutip, format 62xxxxxxxxxx
+const WHATSAPP_NUMBER_2 = "";
 const OFFICIAL_EMAIL = "montessoriglobal.unggul@gmail.com";
 
 (function () {
@@ -28,6 +30,7 @@ const OFFICIAL_EMAIL = "montessoriglobal.unggul@gmail.com";
     email: OFFICIAL_EMAIL,
     address: 'Komplek Depok Maharaja Blok D7, Jl. Sawangan, Depok, Jawa Barat, Indonesia.',
     whatsapp: WHATSAPP_NUMBER,
+    whatsapp2: WHATSAPP_NUMBER_2,
     hours: ['Monday – Saturday: 08.00 – 16.00 WIB']
   });
 
